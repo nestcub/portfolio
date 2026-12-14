@@ -79,8 +79,8 @@ export default function KnowMe() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious className="left-2 border-white/10 bg-black/60 text-white hover:bg-black/80" />
-            <CarouselNext className="right-2 border-white/10 bg-black/60 text-white hover:bg-black/80" />
+            {/* <CarouselPrevious className="left-2 border-white/10 bg-black/60 text-white hover:bg-black/80" />
+            <CarouselNext className="right-2 border-white/10 bg-black/60 text-white hover:bg-black/80" /> */}
           </Carousel>
         </section>
 
@@ -99,6 +99,13 @@ export default function KnowMe() {
                     {job.role} <span className="text-white/50">· {job.company}</span>
                   </h3>
                   <p className="text-sm leading-relaxed text-muted-foreground">{job.summary}</p>
+                  {job.highlights && (
+                    <ul className="list-disc space-y-1.5 pl-4 pt-1 text-sm leading-relaxed text-muted-foreground marker:text-white/30">
+                      {job.highlights.map((h) => (
+                        <li key={h}>{h}</li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               </div>
             ))}

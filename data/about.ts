@@ -8,6 +8,7 @@ export type Experience = {
   role: string;
   period: string;
   summary: string;
+  highlights?: string[];
 };
 
 export type ContactLink = {
@@ -21,7 +22,7 @@ export const INTRO =
 export const PHOTOS: Photo[] = [
   { src: "/Images/1000115749.jpg", alt: "Black and white selfie of Neston" },
   { src: "/Images/1000099855.jpg", alt: "Neston at a cafe table" },
-  { src: "/Images/1000114142.jpg", alt: "Neston smiling against a tiled wall" },
+  // { src: "/Images/1000114142.jpg", alt: "Neston smiling against a tiled wall" },
   { src: "/Images/1000085186.webp", alt: "Photo of Neston" },
 ];
 
@@ -31,7 +32,13 @@ export const EXPERIENCE: Experience[] = [
     role: "Forward Deployed Engineer",
     period: "Aug 2026 – Present",
     summary:
-      "Building client proof-of-concepts from ideation to working demos with Next.js, Supabase, Vercel and Render, designed for multi-tenancy and fault tolerance. Cut a client's voicebot operating cost from ₹3 lakh to under ₹20,000 a month.",
+      "Building voice AI solutions and client proof-of-concepts, from ideation to working demos.",
+    highlights: [
+      "Designed prompts and agents for Chat360's voice AI, using graph-style interfaces that connect tool calls to external APIs.",
+      "Built a voice journey web app POC for internal teams, with a connector interface to handle fallbacks after voicebot calls.",
+      "Contributed to Service Journey, a Chat360 automation product for service-led domains such as automobile, finance and real estate.",
+      "Streamlined voice campaign runs, cutting monthly costs from ₹60,000+ to under ₹10,000.",
+    ],
   },
   {
     company: "500x Tech Labs",
@@ -56,7 +63,7 @@ export const PRINCIPLES: string[] = [
 ];
 
 export const SKILLS: Record<string, string[]> = {
-  Languages: ["TypeScript", "JavaScript", "Python"],
+  Languages: ["Python","JavaScript"],
   Frameworks: ["Next.js", "React", "React Native (Expo)", "Express.js", "Django", "Flask"],
   "Infra & Tools": ["PostgreSQL", "Supabase", "AWS S3", "Nginx", "GitHub Actions", "Linux", "Postman", "Claude Code", "Cursor"],
   Concepts: ["Database Schema Design", "REST APIs"],
@@ -73,6 +80,6 @@ export const EDUCATION = {
 export const CONTACT_LINKS: ContactLink[] = [
   { label: "Email", href: "mailto:cabralneston@gmail.com" },
   { label: "GitHub", href: "https://github.com/nestcub" },
-  { label: "LinkedIn", href: "" },
-  { label: "Resume", href: "https://drive.google.com/file/d/17YQxaf_5gq2QOnoorUhAEM8qsNoXG_dH/view?usp=sharing" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/neston-cabral-499b30265/" },
+  { label: "Resume", href: "https://drive.google.com/file/d/1lsjZMa8esJ0oxKRhBQFvUN-gPWYz2CTn/view?usp=sharing" },
 ];

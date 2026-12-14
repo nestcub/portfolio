@@ -10,7 +10,7 @@ export type WebApp = {
 export const WEB_APPS: WebApp[] = [
   {
     title: "FingerTips",
-    demo: "https://fingertips.touchstonepartners.com/",
+    // demo: "https://fingertips.touchstonepartners.com/",
     description:
       "A case management platform for Indian law firms with matter management, finance tracking, role-based access control, and workflow automation.",
     tags: [
@@ -55,6 +55,7 @@ export const WEB_APPS: WebApp[] = [
   // },
   {
     title: "AI Call Transcription & Analytics Dashboard",
+    demo: "https://springcalls.vercel.app/",
     description:
       "A full-stack dashboard that transcribes customer call recordings with Whisper and surfaces call analytics, cutting manual review from a full team to a single reviewer.",
     tags: [
